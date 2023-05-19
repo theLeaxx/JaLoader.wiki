@@ -25,13 +25,13 @@ You *may* also need to adjust how the object sits in the trunk & when you're hol
 
 The first Vector3 in `AdjustCustomObjectPosition` represents the throw rotation (when you drop the object from your hands, should it be rotated?), meanwhile the second one represents the position of the object *while* you're holding it (useful if it's clipping through the camera or it's just in an awkward position)
 
-For `AdjustCustomObjectTrunkPosition` it's a bit different; The first vector represents the position of the object in the trunk, the second one its rotation and the third one its dimensions (DON'T USE `transform.localScale` HERE). You can find a list of recommended values that some of the in-game objects use [here](https://github.com/theLeaxx/JaLoader/wiki/Custom-Objects-Position)
+For `AdjustCustomObjectTrunkPosition` it's a bit different; The first vector represents the position of the object in the trunk, the second one its rotation and the third one its dimensions (DON'T USE `transform.localScale` HERE). You can find a list of recommended values that some of the in-game objects use [here](https://github.com/theLeaxx/JaLoader/wiki/Custom-Objects-Position).
 
 After this step, you need to register it in the `CustomObjectsManager`, doing this:
 
 ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/45f8a9ed-ba2a-4ed0-92b5-0e2c17f2ea8f)
 
-, where `obj` is the GameObject you want to register and `JMLEngine` is the object's internal ID
+, where `obj` is the GameObject you want to register and `JMLEngine` is the object's internal ID.
 
 ## If you want to make a custom engine part, you can now go [here](https://github.com/theLeaxx/JaLoader/wiki/Using-Custom-Engine-Parts) to check out how.
 
