@@ -1,14 +1,14 @@
 * ## So you've decided you want to make your own mod? Great decision! Here's an introductory guide to modding with JaLoader.
 
 # Baby steps
-First of all, make sure you have JaLoader installed so you can test your mod instead of blindly coding. You can take a look at how to install it [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-via-JaPatcher) (or [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-manually)).
+First of all, make sure you have JaLoader installed, so you can test your mod instead of blindly coding. You can take a look at how to install it [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-via-JaPatcher) (or [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-manually)).
 
 # We're getting to the coding part soon, I promise
 Whether you're using Visual Studio or Rider or anything else, it doesn't matter much. I use Visual Studio, so this guide will be based around it.
 
 Now, you have 2 ways of creating your project:
 1. (Visual Studio only) You can download the provided VS template from [here](https://github.com/theLeaxx/JaLoader/releases/latest), install it then create a new project based on that, or;
-2. Create a new project, based on "Class Library (.NET Framework)" and make sure to use .NET Framework 3.5
+2. Create a new project, based on "Class Library (.NET Framework)" and **make sure to use .NET Framework 3.5**.
 
 Either way, you should now have a project ready for coding. However, as is usual with modding, you're not *actually* ready yet. You need to add references to a few DLL's. Here's how to do that in Visual Studio:
 
