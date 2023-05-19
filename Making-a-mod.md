@@ -1,15 +1,7 @@
 * ## So you've decided you want to make your own mod? Great decision! Here's an introductory guide to modding with JaLoader.
 
 # Baby steps
-First of all, make sure you have JaLoader installed so you can test your mod instead of blindly coding. You can download the latest release from [here](https://github.com/theLeaxx/JaLoader/releases/latest).
-
-To install it, run the JaPatcher executable, select your game folder & desired mod folder, then click on Install. 
-
-If everything goes well, it should look like this:
-
-![image](https://github.com/theLeaxx/JaLoader/assets/101940826/f854c06c-09ab-4e36-9676-fd61a0695b39)
-
-(it even has auto dark-mode for all you night owls out there!)
+First of all, make sure you have JaLoader installed so you can test your mod instead of blindly coding. You can take a look at how to install it [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-via-JaPatcher) (or [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-manually)).
 
 # We're getting to the coding part soon, I promise
 Whether you're using Visual Studio or Rider or anything else, it doesn't matter much. I use Visual Studio, so this guide will be based around it.
