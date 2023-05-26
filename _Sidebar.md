@@ -1,3 +1,5 @@
+* [[Home]]
+
 # For players
 * [[Installing JaLoader via JaPatcher]]
 * [[Installing JaLoader manually]]
