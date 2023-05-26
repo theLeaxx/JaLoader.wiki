@@ -1,5 +1,6 @@
 # For players
 * [[Installing JaLoader via JaPatcher]]
+* [[Installing JaLoader manually]]
 * [[Installing mods]]
 
 # For modders
