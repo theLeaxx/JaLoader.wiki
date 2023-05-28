@@ -7,7 +7,7 @@ First of all, make sure you have JaLoader installed, so you can test your mod in
 Whether you're using Visual Studio or Rider or anything else, it doesn't matter much. I use Visual Studio, so this guide will be based around it.
 
 Now, you have 2 ways of creating your project:
-1. (Visual Studio only) You can download the provided VS template from [here](https://github.com/theLeaxx/JaLoader/releases/latest), install it then create a new project based on that, or;
+1. (Visual Studio only) You can download the provided VS template from [here](https://github.com/theLeaxx/JaLoader/releases/latest), installing it by moving `JaLoader Mod Template.zip` into `Documents\Visual Studio 2022\Templates\ProjectTemplates`, then creating a new project based on that, or;
 2. Create a new project, based on "Class Library (.NET Framework)" and **make sure to use .NET Framework 3.5**.
 
 Either way, you should now have a project ready for coding. However, as is usual with modding, you're not *actually* ready yet. You need to add references to a few DLL's. Here's how to do that in Visual Studio:
