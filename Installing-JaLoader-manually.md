@@ -4,11 +4,11 @@
 
 After that, open the archive and go into the `Assets` folder.
 
-From there, copy `doorstop_config.ini` and `winhttp.dll` to your main game folder, like this:
+From there, copy `doorstop_config.ini`, `winhttp.dll` and `discord_game_sdk.dll` to your main game folder, like this:
 
 ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/8a530569-6492-43f2-a0ec-b448544a5ae6)
 
-Then, copy `JaLoader.dll`, `JaPreLoader.dll` and `Theraot.Core.dll` to `Jalopy_Data/Managed`, like this:
+Then, copy `JaLoader.dll`, `JaPreLoader.dll`, `Theraot.Core.dll` and `NAudio.dll` to `Jalopy_Data/Managed`, like this:
 
 ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/3457ab0f-f0d9-4d80-8704-0e7a75c8f335)
 
