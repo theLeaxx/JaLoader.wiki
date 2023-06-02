@@ -12,7 +12,7 @@ You can load assets like this:
 
 ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/bd0a768a-e851-41c5-921b-7d174d9fcfc1)
 
-, where `assetName` is the file name, `prefabName` is the GameObject's name and `.unity3d` is the file's ending.
+, where the first `engine` is the file name, the second `engine` is the GameObject's name and `.unity3d` is the file's ending.
 
 ## Make sure to do this inside the `CustomObjectsRegistration` method. (also check out [this](https://github.com/theLeaxx/JaLoader/wiki/Using-Custom-Objects) page if you're planning on using it in-game)
 
