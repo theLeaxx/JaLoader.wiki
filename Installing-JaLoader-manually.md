@@ -1,3 +1,5 @@
+# This method no longer works with versions of JaLoader >= 1.1.0!
+
 ## If you prefer manual installation, there's also a way to do that!
 
 ### First, you have to download the latest release of JaLoader from [here](https://github.com/theLeaxx/JaLoader/releases/latest).
