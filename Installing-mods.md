@@ -4,7 +4,7 @@
 There are a few ways of doing this:
 * Checking in-game - Your mods folder is displayed in the top-left part of your screen. This can be toggled on or off in the settings.
 * Checking via JaPatcher - If the Jalopy installation you located was already patched, JaPatcher will display the current mod location
-* Checking the contents of `ModsLocation.json` - In your Jalopy main folder, you can find a file named `ModsLocation.json`. You can open it with any text editor and see your mods path.
+* **JaLoader < 1.1.0** Checking the contents of `ModsLocation.json` - In your Jalopy main folder, you can find a file named `ModsLocation.json`. You can open it with any text editor and see your mods path.
 
 # I found it, what now?
 Simply drag and drop your mod files in the mods folder.
