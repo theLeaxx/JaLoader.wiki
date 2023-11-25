@@ -1,30 +1,57 @@
-* ## So you've decided you want to make your own mod? Great decision! Here's an introductory guide to modding with JaLoader.
+# Introduction
+So you've decided you want to make your own mod? Great decision! This guide will help you get started with modding using JaLoader.
 
-# Baby steps
-First of all, make sure you have JaLoader installed, so you can test your mod instead of blindly coding. You can take a look at how to install it [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-via-JaPatcher) (or [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-manually)).
+# Installation
+Firstly, make sure you have JaLoader installed to test your mod while coding it. Follow the installation steps [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-via-JaPatcher) or [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-manually).
 
-# We're getting to the coding part soon, I promise
-Whether you're using Visual Studio or Rider or anything else, it doesn't matter much. I use Visual Studio, so this guide will be based around it.
+# Setting Up Your Project
+Regardless of whether you're using Visual Studio, Rider, or any other IDE, you have two ways of creating your project:
 
-Now, you have 2 ways of creating your project:
-1. (Visual Studio only) You can download the provided VS template from [here](https://github.com/theLeaxx/JaLoader/releases/latest), installing it by moving `JaLoader Mod Template.zip` into `Documents\Visual Studio 2022\Templates\ProjectTemplates`, then creating a new project based on that, or;
-2. Create a new project, based on "Class Library (.NET Framework)" and **make sure to use .NET Framework 3.5**.
+**1. Using Provided Templates**
 
-Either way, you should now have a project ready for coding. However, as is usual with modding, you're not *actually* ready yet. You need to add references to a few DLL's. Here's how to do that in Visual Studio:
+* Install templates from [here](https://github.com/theLeaxx/JaLoader/wiki/Templates).
+* Create a new project in Visual Studio or Rider based on these templates.
 
-1. Find the Solution Explorer and right-click on "References" then click on "Add Reference"
+**2. Creating an Empty Project**
+
+* Create a new empty project based on `Class Library (.NET Framework)` for Visual Studio or `.NET Framework - Class Library` for Rider.
+* **Make sure to use .NET Framework 3.5!**
+
+# Managing References
+If you opted not to use the provided templates or your game is not installed in the default `C:\Program Files (x86)\Steam\steamapps\common\Jalopy`, you will need to manually add references to your project and include specific namespaces in your code. Follow these steps:
+
+### For Visual Studio
+1. Find the Solution Explorer and right-click on "**References**" then click on "**Add Reference**"
 
 ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/12ff05a7-2350-44e4-9409-0bcb425e639c)
 
-2. Click on "Browse", then navigate to your Jalopy installation, then go into Jalopy_Data, and then finally in Managed
+2. Click on "**Browse**", then navigate to your Jalopy installation, then go into **Jalopy_Data**, and then finally in **Managed**
 
 ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/7fa98a4f-e989-4f6e-a230-8347060a3a38)
 
-3. Hold CTRL and select `JaLoader.dll`, `Assembly-CSharp.dll`, `UnityEngine.dll`, `UnityEngine.CoreModule.dll` to begin with, then click Add and then OK
+3. Hold CTRL and select `JaLoader.dll`, `Assembly-CSharp.dll`, `Theraot.Core.dll`, `UnityEngine.CoreModule.dll` to begin with, then click **Add** and then **OK**
 
-4. If you used the template, you are now ready to start writing whatever your imagination desires. If not, you'll have to write these and fill them 
-in appropriately:
+### For Rider
 
-![image](https://github.com/theLeaxx/JaLoader/assets/101940826/23c0900e-25ea-454a-add1-7ec0bf7279b9)
+1. Find the Explorer, right-click on an empty space or on "Dependencies", then click on "Reference"
+
+![image](https://github.com/theLeaxx/JaLoader/assets/101940826/073c64e0-62e1-484d-abac-1d6eb9df1d5e)
+
+2. Click on "Add From...", then navigate to your Jalopy installation, then go into **Jalopy_Data**, and then finally in **Managed**
+
+![image](https://github.com/theLeaxx/JaLoader/assets/101940826/96091792-6642-4c6d-aec0-482d596bc3a6)
+
+3. Hold CTRL and select `JaLoader.dll`, `Assembly-CSharp.dll`, `Theraot.Core.dll`, `UnityEngine.CoreModule.dll` to begin with, then click **Open**.
+
+# Code primer & namespace inclusions
+If you used the template, these steps are unnecessary. Otherwise, you will need to write the code below and also add the following namespaces:
+
+![image](https://github.com/theLeaxx/JaLoader/assets/101940826/daebd88f-d648-4874-b086-0780b85d2053)
+
+```
+using JaLoader;
+using System.Collections.Generic;
+using UnityEngine;
+```
 
 ## You're now a certified Jalopy modder! Go wild and write whatever your want! (or just go to the next wiki page)
