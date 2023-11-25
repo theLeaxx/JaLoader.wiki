@@ -20,7 +20,7 @@ Regardless of whether you're using Visual Studio, Rider, or any other IDE, you h
 # Managing References
 If you opted not to use the provided templates or your game is not installed in the default `C:\Program Files (x86)\Steam\steamapps\common\Jalopy`, you will need to manually add references to your project and include specific namespaces in your code. Follow these steps:
 
-### For Visual Studio
+## For Visual Studio
 1. Find the Solution Explorer and right-click on "**References**" then click on "**Add Reference**"
 
 ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/12ff05a7-2350-44e4-9409-0bcb425e639c)
@@ -31,7 +31,7 @@ If you opted not to use the provided templates or your game is not installed in 
 
 3. Hold CTRL and select `JaLoader.dll`, `Assembly-CSharp.dll`, `Theraot.Core.dll`, `UnityEngine.CoreModule.dll` to begin with, then click **Add** and then **OK**
 
-### For Rider
+## For Rider
 
 1. Find the Explorer, right-click on an empty space or on "Dependencies", then click on "Reference"
 
