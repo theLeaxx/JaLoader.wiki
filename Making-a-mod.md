@@ -54,4 +54,9 @@ using System.Collections.Generic;
 using UnityEngine;
 ```
 
-## You're now a certified Jalopy modder! Go wild and write whatever your want! (or just go to the next wiki page)
+# Final steps
+You'll now need to:
+* fill in all the required variables (ModID, ModName, ModAuthor, ModVersion (ModDescription & GitHubLink are optional))
+* adjust WhenToInit, Dependencies and UseAssets to your specific use-case and you're done!
+
+# You're done! I suggest you move on to the [next](https://github.com/theLeaxx/JaLoader/wiki/Versioning-your-mod) page now.
