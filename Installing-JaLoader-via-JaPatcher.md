@@ -1,23 +1,22 @@
-# Downloading the patcher
-## You can also install JaLoader manually, although with some extra steps. You can take a look [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-manually) to see how.
+# Downloading and Installing JaLoader
 
-You can download the latest release of JaLoader from [here](https://github.com/theLeaxx/JaLoader/releases/latest).
+## Downloading the Patcher
+You can install JaLoader manually with some extra steps. Check [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-manually) for manual installation instructions.
 
-# Installing JaLoader
+Download the latest release of JaLoader from [here](https://github.com/theLeaxx/JaLoader/releases/latest).
 
-To install it, run the JaPatcher executable, then select the game's executable 
+## Installing JaLoader
 
-It's usually located at `C:\Program Files (x86)\Steam\steamapps\common\Jalopy\Jalopy.exe`, but you can also right click the game in Steam, go to `Browse local files` and copy the route for it if you have multiple hard-drives and/or placed it not in a normal area. 
+1. Run the JaPatcher executable.
+2. Select the game's executable, typically located at `C:\Program Files (x86)\Steam\steamapps\common\Jalopy\Jalopy.exe`. If you have the game installed in a custom location, right-click the game in Steam, go to `Browse local files`, and copy the route.
 
-![image](https://github.com/theLeaxx/JaLoader/assets/101940826/e4313ec6-17b7-4f30-a5dd-26c0edc5f16d)
+   ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/e4313ec6-17b7-4f30-a5dd-26c0edc5f16d)
+3. Choose your desired mod folder.
+4. Click on "Install."
 
-After that, you can select your desired mod folder, then click on Install
+   ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/e6d3a893-6468-49f1-8efd-b8e2b71a3ec2)
+5. If the installation is successful, the interface should resemble the following:
 
-![image](https://github.com/theLeaxx/JaLoader/assets/101940826/e6d3a893-6468-49f1-8efd-b8e2b71a3ec2)
+   ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/f854c06c-09ab-4e36-9676-fd61a0695b39)
 
-
-If everything goes well, it should look similar to this:
-
-![image](https://github.com/theLeaxx/JaLoader/assets/101940826/f854c06c-09ab-4e36-9676-fd61a0695b39)
-
-## You're done! You have now enhanced your Jalopy experience with a few mouse clicks.
+## Congratulations! You have now enhanced your Jalopy experience with just a few simple steps.
