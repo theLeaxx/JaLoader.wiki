@@ -1,24 +1,25 @@
-## Well there, you decided to use custom assets in your mod. How do you do that?
+# Introduction
+Custom assets refer to any additional resources, such as textures, models, sounds, or other files, that your mod utilizes. If your mod makes use of custom assets and relies on the "LoadAsset<T>" function, you need to set a specific flag to indicate this. This guide will walk you through the process of enabling the use of custom assets in your mod.
 
-# Assurance
-Make you sure set `UseAssets` to true, like this:
+**If you don't know how to create assets, go [here](https://github.com/theLeaxx/JaLoader/wiki/Creating-assets).**
 
-![image](https://github.com/theLeaxx/JaLoader/assets/101940826/77406a8a-8e9e-48fe-9fa3-9ba0de44baaa)
+# Enabling Custom Assets
+In your mod's code, you can enable the use of custom assets by setting a boolean property. If your mod uses the "LoadAsset<T>" function, you need to set this property to true.
+```
+public override bool UseAssets => true;
+```
 
-We can now move on to loading the asset. (didn't think we would get there this quickly huh?)
+# How to actually load the asset
+Once you've enabled custom assets in your mod, you can utilize the "LoadAsset<T>" function to load and use custom resources dynamically during runtime. This function allows your mod to access and integrate custom assets seamlessly.
 
-# Actually loading the asset(s)
-You can load assets like this:
+You can use this function anywhere, anytime in your code. For example:
+```
+var loadedObject = LoadAsset<T>("assetName", "prefabName", "fileSuffix", "prefabSuffix");
+```
+* `T` is the type that will be returned; this can be, for example, `GameObject`, or `Texture2D`, and so on
+* `assetName` is the exported assetbundle's name
+* `prefabName` is the prefab's name in the editor
+* `fileSuffix` is the exported assetbundle's file suffix, usually this is just blank (""), although usually `.unity3d` is used
+* `prefabSuffix` is the prefab's suffix; for GameObjects, use `.prefab`; for other types, use their respective suffix, as in the editor
 
-![image](https://github.com/theLeaxx/JaLoader/assets/101940826/bd0a768a-e851-41c5-921b-7d174d9fcfc1)
-
-, where the first `engine` is the file name, the second `engine` is the GameObject's name and `.unity3d` is the file's ending.
-
-## Make sure to do this inside the `CustomObjectsRegistration` method. (also check out [this](https://github.com/theLeaxx/JaLoader/wiki/Using-Custom-Objects) page if you're planning on using it in-game)
-
-You can then Instantiate your asset like this, at any point (you don't need to assign it to something):
-
-![image](https://github.com/theLeaxx/JaLoader/assets/101940826/059c1dd4-4c6f-48c4-ba0b-91a2d4081ec7)
-
-
-
+You can then use the `loadedObject` variable anywhere in your code - for example, if it's a `GameObject`, you can now do `Instantiate(loadedObject);`
