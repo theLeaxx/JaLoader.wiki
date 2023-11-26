@@ -9,4 +9,7 @@ There are a few ways of doing this:
 # I found it, what now?
 Simply drag and drop your mod files in the mods folder.
 
+# The fancy method
+You can enable the `Enable JaDownloader` option in the modloader settings, then you can automatically install mods with mods that support it!
+
 ## You're done! The mod is now _(most likely)_ successfully installed and you can use it in-game!
