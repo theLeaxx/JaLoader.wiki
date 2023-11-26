@@ -6,9 +6,12 @@
 * [[Installing mods]]
 
 # For modders
-* [[Making a mod]]
 * [[Order of Execution]]
-* [[Loading custom assets]]
+* [[Templates]]
+* [[Making a mod]]
+* [[Versioning your mod]]
+* [[Creating assets]]
+* [[Using custom assets]]
 * [[Using Custom Objects]]
 * [[Common errors]]
 
