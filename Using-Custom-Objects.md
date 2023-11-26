@@ -16,7 +16,7 @@ If you want a standard object that can be picked up, placed, and so on, you need
 
             GameObject obj = Instantiate(LoadAsset<GameObject>("example", "example", "", ".prefab"));
 
-            ModHelper.Instance.AddBasicObjectLogic(obj, objName, objDescription, price, weight, canFindInCrates, canBuyInStore) 
+            ModHelper.Instance.AddBasicObjectLogic(obj, objName, objDescription, price, weight, canFindInCrates, canBuyInStore);
 
             CustomObjectsManager.Instance.RegisterObject(obj, "ObjectID");
         }
