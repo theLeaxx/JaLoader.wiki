@@ -8,7 +8,7 @@ Before you begin creating asset bundles, ensure that you are using Unity version
 **If you've never used Unity before, I suggest you look up its official documentation or watch a few beginner videos about it - you're not going to need to know much**
 
 To create AssetBundles in Unity, you can use the following script. This script is an example of how to build asset bundles in the Unity:
-```
+```csharp
 using UnityEditor;
 using System.IO;
 using System;
