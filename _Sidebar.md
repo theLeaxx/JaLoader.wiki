@@ -14,6 +14,7 @@
 * [[Using custom assets]]
 * [[Using Custom Objects]]
 * [[Objects Dimensions]]
+* [[Using Custom Engine Parts]]
 * [[Common errors]]
 
 # 
