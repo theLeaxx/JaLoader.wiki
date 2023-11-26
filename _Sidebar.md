@@ -10,9 +10,10 @@
 * [[Templates]]
 * [[Making a mod]]
 * [[Versioning your mod]]
-* [[Creating assets]]
+* [[Creating Assets]]
 * [[Using custom assets]]
 * [[Using Custom Objects]]
+* [[Objects Dimensions]]
 * [[Common errors]]
 
 # 
