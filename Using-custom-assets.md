@@ -5,7 +5,7 @@ Custom assets refer to any additional resources, such as textures, models, sound
 
 # Enabling Custom Assets
 In your mod's code, you can enable the use of custom assets by setting a boolean property. If your mod uses the "LoadAsset<T>" function, you need to set this property to true.
-```
+```csharp
 public override bool UseAssets => true;
 ```
 
@@ -13,7 +13,7 @@ public override bool UseAssets => true;
 Once you've enabled custom assets in your mod, you can utilize the "LoadAsset<T>" function to load and use custom resources dynamically during runtime. This function allows your mod to access and integrate custom assets seamlessly.
 
 You can use this function anywhere, anytime in your code. For example:
-```
+```csharp
 var loadedObject = LoadAsset<T>("assetName", "prefabName", "fileSuffix", "prefabSuffix");
 ```
 * `T` is the type that will be returned; this can be, for example, `GameObject`, or `Texture2D`, and so on
