@@ -1,15 +1,24 @@
-# Understandably, you would like to install some cool mods you found. Here's a tutorial on how to do that!
+# Installing Mods in Jalopy
 
-# Locating your mods folder
-There are a few ways of doing this:
-* Checking in-game - Your mods folder is displayed in the top-left part of your screen. This can be toggled on or off in the settings.
-* Checking via JaPatcher - If the Jalopy installation you located was already patched, JaPatcher will display the current mod location
-* **JaLoader < 1.1.0** Checking the contents of `ModsLocation.json` - In your Jalopy main folder, you can find a file named `ModsLocation.json`. You can open it with any text editor and see your mods path.
+## Locating Your Mods Folder
 
-# I found it, what now?
-Simply drag and drop your mod files in the mods folder.
+There are several ways to find your mods folder:
 
-# The fancy method
-You can enable the `Enable JaDownloader` option in the modloader settings, then you can automatically install mods with mods that support it!
+- **In-Game:** Check the top-left part of your screen; the mods folder location is displayed. Toggle this on or off in the settings.
+- **Via JaPatcher:** If your Jalopy installation is already patched, JaPatcher will display the current mod location.
+- **JaLoader < 1.1.0:** Check the contents of `ModsLocation.json` in your Jalopy main folder. Open it with a text editor to see your mods path.
 
-## You're done! The mod is now _(most likely)_ successfully installed and you can use it in-game!
+## Placing Your Mods
+
+1. **Manual Method:** Drag and drop your mod files (usually `.dll` or other relevant formats) directly into the mods folder.
+   
+2. **Fancy Method - JaDownloader:**
+   - Enable the `Enable JaDownloader` option in the modloader settings.
+   - Mods that support JaDownloader can be automatically installed using this feature.
+
+## Important Note:
+
+- Check for any mod dependencies or specific JaLoader versions required by the mods you intend to install.
+  - If you're missing required dependencies or have an incompatible JaLoader version, JaLoader will prompt you with instructions on what steps to take to resolve the issue.
+
+You're done! Your mod is now (most likely) successfully installed and ready for use in-game!
