@@ -9,6 +9,8 @@
 * [[Order of Execution]]
 * [[Templates]]
 * [[Making a mod]]
+* [[Using Events]]
+* [[Adding settings for mods]]
 * [[Versioning your mod]]
 * [[Creating Assets]]
 * [[Using custom assets]]
