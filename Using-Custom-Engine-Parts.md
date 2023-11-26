@@ -35,10 +35,11 @@ In your CustomObjectsRegistration method, after instantiating your object, you n
         Battery,
         WaterTank,
         Extra,
-        Custom
+        Custom,
+        Default
     }
 ```
-Your engine parts can be any of those. As of JaLoader 1.2.0, Custom, Extra and WaterTank are not available.
+Your engine parts can be any of those. As of JaLoader 1.2.0, Custom, Extra and WaterTank are not available. Default is for normal custom objects.
 
 # Configuring the part
 For each engine part, there exists a function that allows you to configure its properties. Here are all the functions:
