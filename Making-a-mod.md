@@ -48,7 +48,7 @@ If you used the template, these steps are unnecessary. Otherwise, you will need 
 
 ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/daebd88f-d648-4874-b086-0780b85d2053)
 
-```
+```csharp
 using JaLoader;
 using System.Collections.Generic;
 using UnityEngine;
