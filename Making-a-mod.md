@@ -12,9 +12,9 @@ Regardless of whether you're using Visual Studio, Rider, or any other IDE, you h
 * Install templates from [here](https://github.com/theLeaxx/JaLoader/wiki/Templates).
 * Create a new project in Visual Studio or Rider based on these templates.
 
-**2. Creating an Empty Project**
-
-* Create a new empty project based on `Class Library (.NET Framework)` for Visual Studio or `.NET Framework - Class Library` for Rider.
+**2. Creating the Project**
+* If you're using the templates, create a new project based on the `JaLoader Mod Template` template
+* If not using the templates, create a new empty project based on `Class Library (.NET Framework)` for Visual Studio or `.NET Framework - Class Library` for Rider.
 * **Make sure to use .NET Framework 3.5!**
 
 # Managing References
