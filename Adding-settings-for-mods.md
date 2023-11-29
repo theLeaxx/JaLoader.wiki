@@ -2,7 +2,7 @@
 Mod settings allow users to customize their experience and tailor the mod to their preferences. In this guide, we'll explore how to declare and utilize various types of mod settings for your mod.
 
 # Initializing Mod Settings
-Before declaring any settings, it's crucial to instantiate the settings using the `InstantiateSettings `method. Ensure this is done at the beginning of your `SettingsDeclaration `method:
+Before declaring any settings, it's crucial to instantiate the settings using the `InstantiateSettings` method. Ensure this is done at the beginning of your `SettingsDeclaration` method:
 ```csharp
 public override void SettingsDeclaration()
 {
