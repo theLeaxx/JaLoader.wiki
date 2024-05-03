@@ -1,0 +1,1 @@
+## You can follow [this](https://www.youtube.com/watch?v=xHRmEonmRKQ) tutorial to find out how to add custom songs! A text tutorial on this page will come soon.
