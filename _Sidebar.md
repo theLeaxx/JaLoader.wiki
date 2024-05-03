@@ -4,6 +4,7 @@
 * [[Installing JaLoader via JaPatcher]]
 * [[Installing JaLoader manually]]
 * [[Installing mods]]
+* [[Adding Custom Songs]]
 
 # For modders
 * [[Order of Execution]]
