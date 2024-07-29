@@ -10,6 +10,7 @@
 * [[Order of Execution]]
 * [[Templates]]
 * [[Making a mod]]
+* [[Cross-Compatibility Guide]]
 * [[Using Events]]
 * [[Adding settings for mods]]
 * [[Versioning your mod]]
