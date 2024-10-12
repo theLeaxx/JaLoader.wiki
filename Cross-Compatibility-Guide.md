@@ -8,6 +8,7 @@ Before getting to work, you should downgrade your game to 1.0. After that, you n
 * `Assembly-UnityScript.dll`
 * `Assembly-UnityScript-firstpass.dll`
 * `UnityEngine.dll`
+
 You may need additional assemblies based on your mod, but these are usually mandatory.
 
 ### 2. Creating a new file/script
