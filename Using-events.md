@@ -1,4 +1,4 @@
-# Events are not yet available for Jalopy <= v1.0
+# Events are not yet available for Jalopy <= v1.0!
 
 # Introduction
 Events provide a powerful mechanism for communication between different parts of your mod, other mods, the modloader, or even the game. The EventsManager allows scripts to subscribe to various events and respond accordingly. Let's explore how you can leverage these events to enhance the functionality of your mod.
