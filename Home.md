@@ -1,6 +1,6 @@
 # Welcome to the JaLoader wiki!
 
-<img src="https://github.com/theLeaxx/JaLoader/assets/101940826/9c3148c2-9db0-4357-874d-a1ed0f929f52" width="300">
+<img src="https://github.com/user-attachments/assets/85715141-7d74-4770-9c2e-d3995d682033" width="300">
 
 # What is JaLoader?
 **JaLoader is a mod loader & manager for Jalopy. It's made to be as seamless of an integration as possible, while still being easy to use.**
