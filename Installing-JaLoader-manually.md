@@ -1,4 +1,5 @@
 # This method no longer works with versions of JaLoader >= 1.1.0!
+Newer versions save some values in the registry, which are harder to manually write. A tutorial will come at some point.
 
 ## If you prefer manual installation, there's also a way to do that!
 
