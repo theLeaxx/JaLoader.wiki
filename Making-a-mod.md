@@ -41,7 +41,7 @@ If you opted not to use the provided templates or your game is not installed in 
 
 ![image](https://github.com/theLeaxx/JaLoader/assets/101940826/96091792-6642-4c6d-aec0-482d596bc3a6)
 
-3. Hold CTRL and select `JaLoader.dll`, `Assembly-CSharp.dll`, `Theraot.Core.dll`, `UnityEngine.CoreModule.dll` to begin with, then click **Open**.
+3. Hold CTRL and select `JaLoader.dll`, `Assembly-CSharp.dll`, `Monomod.Backports.dll`, `UnityEngine.CoreModule.dll` to begin with, then click **Open**.
 
 # Code primer & namespace inclusions
 If you used the template, these steps are unnecessary. Otherwise, you will need to write the code below and also add the following namespaces:
