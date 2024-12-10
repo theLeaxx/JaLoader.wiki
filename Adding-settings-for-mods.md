@@ -39,6 +39,12 @@ Keybind settings let users assign a keyboard key or combination to a function. E
 ```csharp
 AddKeybind(ID, name, defaultPrimaryKey, defaultSecondaryKey); // there is also a version without secondary keys
 ```
+## Input fields
+Input fields let users write anything in a small box, which can later be read from the mod. Example:
+```csharp
+AddInput(ID, name, defaultValue, placeholderText);
+```
+
 # Customizing Settings UI
 You can add headers to group related settings:
 
@@ -69,5 +75,9 @@ KeyCode primaryKeybind = GetPrimaryKeybind(ID);
 ## Secondary Keybind:
 ```csharp
 KeyCode secondaryKeybind = GetSecondaryKeybind(ID);
+```
+## Input fields:
+```csharp
+string value = GetInputFieldValue(ID);
 ```
 These functions retrieve the current values of the respective settings, allowing you to adapt your mod's behavior based on user preferences.
