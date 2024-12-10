@@ -1,4 +1,4 @@
-## You can follow [this](https://www.youtube.com/watch?v=xHRmEonmRKQ) tutorial to find out how to add custom songs! A text tutorial on this page will come soon.
+## You can follow [this](https://www.youtube.com/watch?v=xHRmEonmRKQ) tutorial to find out how to add custom songs! 
 
 # Enabling the feature in-game
 Before anything, we need to enable the "Custom Songs" feature from in-game. It can be found in Modloader Settings/Tweaks. You can also disable Radio Ads from here.
