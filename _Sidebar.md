@@ -21,5 +21,8 @@
 * [[Using Custom Engine Parts]]
 * [[Common errors]]
 
+# Custom paintjobs
+* [[Custom Paintjobs]]
+
 # 
 * [[FAQ]]
