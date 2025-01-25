@@ -16,13 +16,13 @@ public override void SettingsDeclaration()
 Toggle settings are for enabling or disabling a feature. Here's an example:
 
 ```csharp
-AddToggle(ID, name, defaultValue);
+AddToggle("ID", "name", defaultValue);
 ```
 ## Slider
 Slider settings allow users to choose a value within a specified range. Example:
 
 ```csharp
-AddSlider(ID, name, minValue, maxValue, defaultValue, wholeNumbers);
+AddSlider("ID", "name", minValue, maxValue, defaultValue, wholeNumbers);
 ```
 ## Dropdown
 Dropdown settings provide a selection of predefined options. Example:
@@ -31,18 +31,18 @@ Dropdown settings provide a selection of predefined options. Example:
 values[0] = "Value 1";
 values[1] = "Value 2";
 values[2] = "Value 3";
-AddDropdown(ID, name, values[], defaultValue);
+AddDropdown("ID", "name", values[], defaultValue);
 ```
 ## Keybind
 Keybind settings let users assign a keyboard key or combination to a function. Examples:
 
 ```csharp
-AddKeybind(ID, name, defaultPrimaryKey, defaultSecondaryKey); // there is also a version without secondary keys
+AddKeybind("ID", "name", defaultPrimaryKey, defaultSecondaryKey); // there is also a version without secondary keys
 ```
 ## Input fields
 Input fields let users write anything in a small box, which can later be read from the mod. Example:
 ```csharp
-AddInput(ID, name, defaultValue, placeholderText);
+AddInput("ID", "name", defaultValue, placeholderText);
 ```
 
 # Customizing Settings UI
@@ -58,26 +58,26 @@ After users have configured settings, you can retrieve their values using the fo
 
 ## Dropdown Value:
 ```csharp
-int dropdownValue = GetDropdownValue(ID);
+int dropdownValue = GetDropdownValue("ID");
 ```
 ## Toggle Value:
 ```csharp
-bool toggleValue = GetToggleValue(ID);
+bool toggleValue = GetToggleValue("ID");
 ```
 ## Slider Value:
 ```csharp
-float sliderValue = GetSliderValue(ID);
+float sliderValue = GetSliderValue("ID");
 ```
 ## Primary Keybind:
 ```csharp
-KeyCode primaryKeybind = GetPrimaryKeybind(ID);
+KeyCode primaryKeybind = GetPrimaryKeybind("ID");
 ```
 ## Secondary Keybind:
 ```csharp
-KeyCode secondaryKeybind = GetSecondaryKeybind(ID);
+KeyCode secondaryKeybind = GetSecondaryKeybind("ID");
 ```
 ## Input fields:
 ```csharp
-string value = GetInputFieldValue(ID);
+string value = GetInputFieldValue("ID");
 ```
 These functions retrieve the current values of the respective settings, allowing you to adapt your mod's behavior based on user preferences.
