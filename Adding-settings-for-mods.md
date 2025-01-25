@@ -51,7 +51,39 @@ You can add headers to group related settings:
 ```csharp
 AddHeader("text");
 ```
+
+A smaller header, called a disclaimer, is also available:
+```csharp
+AddDisclaimer("text");
+```
 This improves the organization and clarity of your mod settings.
+
+# Settings-related methods
+```csharp
+OnSettingsSaved()
+```
+This method is ran every time the settings are saved.
+
+``csharp
+OnSettingsReset()
+```
+This method is ran every time the settings are reset.
+
+```csharp
+OnSettingsLoaded()
+```
+This method is ran every time the settings are loaded.
+
+```csharp
+OnSettingValueChanged("ID")
+```
+This method is ran every time a setting value is changed (and saved). To check for a specific setting, use:
+```csharp
+if(ID == "ExampleSettingID")
+{
+     // do stuff 
+}
+```
 
 # Retrieving Setting Values
 After users have configured settings, you can retrieve their values using the following functions:
