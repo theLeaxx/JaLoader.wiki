@@ -1,5 +1,3 @@
-# Feature coming soon, page still being written.
-
 # First steps
 * Download the paintjob template from [here](https://github.com/user-attachments/assets/6a217dd1-0fc2-49ba-8bc8-ef6fad1fc7c8)
 * Modify it to your liking
