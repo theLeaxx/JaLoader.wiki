@@ -49,7 +49,7 @@ AddInput("ID", "name", defaultValue, placeholderText);
 You can add headers to group related settings:
 
 ```csharp
-AddHeader(text);
+AddHeader("text");
 ```
 This improves the organization and clarity of your mod settings.
 
