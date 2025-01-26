@@ -64,7 +64,7 @@ OnSettingsSaved()
 ```
 This method is ran every time the settings are saved.
 
-``csharp
+```csharp
 OnSettingsReset()
 ```
 This method is ran every time the settings are reset.
