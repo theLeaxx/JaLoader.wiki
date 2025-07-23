@@ -1,1 +1,1 @@
-![image](https://github.com/theLeaxx/JaLoader/assets/101940826/9839ceae-f236-4539-afef-03fb17c2e06e)
+<img width="390" height="836" alt="image" src="https://github.com/user-attachments/assets/8a1dbd93-9eb9-4a31-be1f-cc2449da3bb3" />
