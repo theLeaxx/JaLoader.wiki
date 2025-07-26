@@ -2,9 +2,9 @@
 
 # For players
 * [[Installing JaLoader via JaPatcher]]
-* [[Installing JaLoader manually]]
 * [[Installing mods]]
 * [[Adding Custom Songs]]
+* [[Custom Paintjobs]]
 
 # For modders
 * [[Order of Execution]]
@@ -20,9 +20,7 @@
 * [[Objects Dimensions]]
 * [[Using Custom Engine Parts]]
 * [[Common errors]]
-
-# Custom paintjobs
-* [[Custom Paintjobs]]
+* [[Exception Error Codes]]
 
 # 
 * [[FAQ]]
