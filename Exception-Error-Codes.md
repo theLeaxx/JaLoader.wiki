@@ -9,3 +9,6 @@ Fix: Add a script containing a class that inherits from Mod or ClassicMod
 
 103 - Invalid characters in ModID, ModName or ModAuthor
 Fix: Remove any underlines `_` or straight lines `|` that exist.
+
+104 - Invalid parameters. Author and ID cannot be null or empty.
+Fix: Fill in Author and ModID
