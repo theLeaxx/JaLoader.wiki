@@ -3,8 +3,6 @@
 ## I've posted a tutorial video over on YouTube! You can access it by clicking [this](https://youtu.be/D-1HhDhWgUA).
 
 ## Downloading the Patcher
-You can install JaLoader manually with some extra steps. Check [here](https://github.com/theLeaxx/JaLoader/wiki/Installing-JaLoader-manually) for manual installation instructions.
-
 Download the latest release of JaLoader from [here](https://github.com/theLeaxx/JaLoader/releases/latest).
 
 ## Installing JaLoader
