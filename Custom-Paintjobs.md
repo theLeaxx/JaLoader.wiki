@@ -9,5 +9,5 @@
 * Download [this](https://github.com/user-attachments/files/18548361/paintjob_data.txt) `.txt` file and place it in the same folder, and name it the same as your paintjob (without the `_texture` suffix), with a `_data` suffix. For example, if your paintjob file is named `super_cool_paintjob_suffix.png`, your data file will be named `super_cool_paintjob_data.txt`.
 * Open the `.txt` data file with any text editor, such as Notepad or Notepad++.
 * Change the name of the paintjob in-game, its price and the author's name. 
-* Optionally, a preview photo can be assigned, by setting the `preview_photo` entry to true, making sure there exists a preview image file named just like the paintjob (without the `_texture` suffix), but with a `_preview` suffix (for example `super_cool_paintjob_preview.png`). It will be shown instead of the default icon in the Laika parts magazine. Its size should be <= 128x128.
+* Optionally, a preview photo can be assigned, by setting the `preview_photo` entry to true, making sure there exists a preview image file named just like the paintjob (without the `_texture` suffix), but with a `_preview` suffix (for example `super_cool_paintjob_preview.png`). It will be shown instead of the default icon in the Laika parts magazine. Its size should be <= 128x128, and be square.
 * That's it, you can test it in-game now!
