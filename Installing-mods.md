@@ -1,5 +1,8 @@
 # Installing Mods in Jalopy
 
+## In-game
+- If JaDownloader is enabled, you can open the mods list and search for the mod's install link (e.g. `jaloader://install/author/name`), and an "Install" button will pop up.
+
 ## Locating Your Mods Folder
 
 There are several ways to find your mods folder:
