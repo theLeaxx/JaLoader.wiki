@@ -1,6 +1,7 @@
 * [[Home]]
 
 # For players
+* [[Full Linux guide]]
 * [[Installing JaLoader via JaPatcher]]
 * [[Installing mods]]
 * [[Adding Custom Songs]]
