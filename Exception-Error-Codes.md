@@ -12,3 +12,6 @@ Fix: Remove any underlines `_` or straight lines `|` that exist.
 
 104 - Invalid parameters. Author and ID cannot be null or empty.
 Fix: Fill in Author and ModID
+
+105 - Could not find ModsLocation!
+Fix: Reinstall with latest version of JaPatcher
