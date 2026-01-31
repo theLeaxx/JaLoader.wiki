@@ -1,0 +1,25 @@
+## This guide assumes you already have Steam and Jalopy installed, and JaPatcher >=5.1.2 downloaded, and extracted.
+
+# Pre-requirements
+
+First, we need to find Jalopy's game files location, by opening Steam, right clicking on Jalopy, then on `Manage`, then on `Browse local files`
+
+This will open a file browser, just copy the location from the navigation bar, and store it somewhere temporarily (e.g. clipboard)
+
+# Patching
+
+Next, run `JaPatcher.exe`, either via Wine, either add it as a Non-Steam game in your Steam library, and run it.
+
+<img width="420" height="182" alt="image" src="https://github.com/user-attachments/assets/56fe70d5-175b-4387-9273-c65def7467fa" />
+
+A small message should appear, press OK, after which a small window with a large text box should appear.
+
+<img width="519" height="142" alt="image" src="https://github.com/user-attachments/assets/bf8663f4-2177-4e59-b1e8-2db13124fea3" />
+
+Paste the path to Jalopy there, as instructed, then press OK.
+
+<img width="581" height="311" alt="image" src="https://github.com/user-attachments/assets/60d056fb-a8dd-43e5-ba22-9a741e86cf6b" />
+
+Now press "Install", and select your desired mod location.
+
+Done!
