@@ -6,6 +6,12 @@ First, we need to find Jalopy's game files location, by opening Steam, right cli
 
 This will open a file browser, just copy the location from the navigation bar, and store it somewhere temporarily (e.g. clipboard)
 
+We also need to tell wine to use the native `winhttp.dll`, found in the game folder.
+
+To do this, right click on Jalopy (in Steam), then on Properties, in General, and write `WINEDLLOVERRIDES="winhttp=n,b" %command%`
+<img width="822" height="588" alt="image" src="https://github.com/user-attachments/assets/34e997b7-792a-44eb-a055-c520906a41ee" />
+
+
 # Patching
 
 Next, run `JaPatcher.exe`, either via Wine, either add it as a Non-Steam game in your Steam library, and run it.
