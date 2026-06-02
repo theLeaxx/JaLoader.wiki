@@ -29,3 +29,11 @@ Paste the path to Jalopy there, as instructed, then press OK.
 Now press "Install", and select your desired mod location.
 
 Done!
+
+# JaPatcher won't start!
+
+If JaPatcher complains about a missing DLL (while it exists), or refuses to start, or wine throws a "Could not load mono into this process" error, all you need to do is:
+
+1. Install winetricks, select the default wine prefix, and select Install a Windows DLL or component
+2. Select `dotnet35`, `dotnet40`, `dotnet45`, `dotnet46`, `dotnet48`, and click OK
+3. Install every one of them using the installer
